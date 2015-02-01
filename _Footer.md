@@ -1,2 +1,3 @@
 E-Mail: khoaofgod@gmail.com
-http://www.phpfastcache.com
+
+Website: http://www.phpfastcache.com
