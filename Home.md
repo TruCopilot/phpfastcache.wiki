@@ -1,6 +1,6 @@
 More information at http://www.phpfastcache.com
 One Class uses for All Cache. You don't need to rewrite your code many times again.
-Supported: Files, MemCache, MemCached, APC, WinCache, X-Cache, PDO with SQLite
+Supported: Redis, Files, MemCache, MemCached, APC, WinCache, X-Cache, Cookie, PDO with SQLite
 ---------------------------
 Reduce Database Calls
 
@@ -13,9 +13,10 @@ With phpFastCache, your page only send 1 query to DB, and use the cache to serve
     include("phpfastcache/phpfastcache.php");
     phpFastCache::setup("storage","auto");
 
-    // phpFastCache support "apc", "memcache", "memcached", "wincache" ,"files", "sqlite" and "xcache"
+    // phpFastCache support "redis", "cookie", "apc", "memcache", "memcached", "wincache" ,"files", "sqlite" and "xcache"
     // You don't need to change your code when you change your caching system. Or simple keep it auto
     $cache = phpFastCache();
+    // $cache = phpFastCache("redis");
 
     // In your Class, Functions, PHP Pages
     // try to get from Cache first. product_page = YOUR Identity Keyword
