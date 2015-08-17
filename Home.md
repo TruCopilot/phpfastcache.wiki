@@ -4,8 +4,8 @@ Supported: Redis, Files, MemCache, MemCached, APC, WinCache, X-Cache, Cookie, PD
 ---------------------------
 Reduce Database Calls
 
-Your website have 10,000 visitors who are online, and your dynamic page have to send 10,000 same queries to database on every page load.
-With phpFastCache, your page only send 1 query to DB, and use the cache to serve 9,999 other visitors.
+If your website has 10,000 visitors, your dynamic page has to send 10,000 times the same query to the database on every page load.
+With phpFastCache, your page only sends one query to the DB and uses the cache to serve the other 9,999 visitors.
 
 ```php
 <?php
