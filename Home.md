@@ -1,5 +1,5 @@
-THIS IS OLD WIKI - WE ARE BUILDING NEW ONE SOON
-FOR VERSION 4 - PLEASE LOOK AT FOLDER "EXAMPLES"
+# THIS IS OLD WIKI - WE ARE BUILDING NEW ONE SOON
+# FOR VERSION 4 - PLEASE LOOK AT FOLDER "EXAMPLES"
 
 More information at http://www.phpfastcache.com
 One Class uses for All Cache. You don't need to rewrite your code many times again.
