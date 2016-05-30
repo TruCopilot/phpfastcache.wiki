@@ -41,8 +41,8 @@ class myCustomCacheClass extends phpFastCacheAbstractProxy
     public function __construct($driver = '', array $config = [])
     {
         // setup your config with $config
-        // setup your driver with $storage 
-        $this->instance = CacheManager::getInstance($storage, $config);
+        // setup your driver with $driver 
+        $this->instance = CacheManager::getInstance($driver, $config);
     }
 }
 
