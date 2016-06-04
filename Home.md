@@ -75,6 +75,7 @@ phpFastCache offers you a lot of useful APIs:
 - getTagsAsString($separator = ', ') // Get the data a string separated by $separator
 - removeTag($tagName) // Remove a tag
 - removeTags(array $tagNames) // Remove some tags
+- getDataAsJsonString($option = 0, $depth = 512)// Return the data as a well-formatted json string
 
 ### ItemPool API
 - getItem($key) // Retrieve an item and returns an empty item if not found
