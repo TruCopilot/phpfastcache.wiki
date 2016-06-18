@@ -17,7 +17,7 @@ PhpFastCache has some options that you may want to know before using them, here'
 * **port** _| int_ The port
 * **username** _| string_ The username
 * **password** _| string_ The password
-* **timeout** _| string_ The timeout (in seconds)
+* **timeout** _| int_ The timeout (in seconds)
 
 These options differs depending the driver that you are using, see **/Examples** folder for more information about these options.
 
