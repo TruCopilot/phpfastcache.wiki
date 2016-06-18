@@ -1,3 +1,1 @@
-E-Mail: khoaofgod@gmail.com
-
-Website: http://www.phpfastcache.com
+> ###### :book::five: This Wiki apply to the version 5 or greater of phpFastCache
