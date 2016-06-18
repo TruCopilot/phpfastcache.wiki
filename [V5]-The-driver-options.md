@@ -1,0 +1,25 @@
+PhpFastCache has some options that you may want to know before using them, here's the list:
+
+### File-based drivers options *
+* **default_chmod** _| int_ This option will define the chmod used to write driver cache files. 
+* **securityKey** _| string_ A security key that define the subdirectory name.
+* **htaccess** _| bool_ Option designed to (dis)allow the auto-generation of .htaccess.
+
+\* Drivers like _Files_, _Sqlite_, _Leveldb_, etc.
+
+### Global options
+* **fallback** _| string_ A driver name used in case the main driver stopped working. E.g. a missing php extension.
+* **compress_data** _| bool_ Compress stored data, if the backend supports it. Currently only supported by _Memcache(d)_ driver.
+* **limited_memory_each_object** _| int (default: 4096)_ Maximum size (bytes) of object stored in memory. Currently only supported by _Cookie_ driver.
+
+### Host/Authenticating options *
+* **host** _| string_ The host
+* **port** _| int_ The port
+* **username** _| string_ The username
+* **password** _| string_ The password
+* **timeout** _| string_ The timeout (in seconds)
+
+These options differs depending the driver that you are using, see **/Examples** folder for more information about these options.
+
+\* Drivers like _CouchBase_, _MongoDb_, _(P)redis_, _Ssdb_, etc.
+
