@@ -134,4 +134,4 @@ $myCacheItem = $cache->clear();
 ### Search system:
 The search system has been removed in favor of Tags features. Remember that the cache must NOT be considered as a search engine like Solr, Sphynx etc.
 
-See examples/tagsMethods.php for more informations
+See examples/tagsMethods.php for more information
