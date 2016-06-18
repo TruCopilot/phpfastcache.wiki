@@ -20,5 +20,3 @@ This has a significant impact on performances due to cr32/serialization for seek
  $cacheItem2 = $driverInstance->getItem('myKey2')->get(); 
  $cacheItem3 = $driverInstance->getItem('myKey3')->get();
 ```
-
-> ###### :book::five: This Wiki apply to the version 5 or greater of phpFastCache
