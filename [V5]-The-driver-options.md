@@ -11,6 +11,7 @@ PhpFastCache has some options that you may want to know before using them, here'
 * **fallback** _| string_ A driver name used in case the main driver stopped working. E.g. a missing php extension.
 * **compress_data** _| bool_ Compress stored data, if the backend supports it. Currently only supported by _Memcache(d)_ driver.
 * **limited_memory_each_object** _| int (default: 4096)_ Maximum size (bytes) of object stored in memory. Currently only supported by _Cookie_ driver.
+* **itemDetailedDate** _| bool (default: false)_ This option will define if the Items will make use of detailed dates such as Creation/modification date.
 
 ### Host/Authenticating options *
 * **host** _| string_ The host
