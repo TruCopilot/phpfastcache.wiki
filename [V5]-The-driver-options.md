@@ -1,25 +1,25 @@
 PhpFastCache has some options that you may want to know before using them, here's the list:
 
 ### File-based drivers options *
-* **default_chmod** _| int_ This option will define the chmod used to write driver cache files. 
-* **securityKey** _| string_ A security key that define the subdirectory name.
-* **htaccess** _| bool_ Option designed to (dis)allow the auto-generation of .htaccess.
+* **default_chmod** _| int>octal (default: 0777)_ `[>=V4]` This option will define the chmod used to write driver cache files. 
+* **securityKey** _| string (default: 'auto')_ `[>=V4]` A security key that define the subdirectory name.
+* **htaccess** _| bool  (default: true)_ `[>=V4]` Option designed to (dis)allow the auto-generation of .htaccess.
 
 \* Drivers like _Files_, _Sqlite_, _Leveldb_, etc.
 
 ### Global options
-* **fallback** _| string_ `[V5]` A driver name used in case the main driver stopped working. E.g. a missing php extension.
-* **compress_data** _| bool_ `[V5]` Compress stored data, if the backend supports it. Currently only supported by _Memcache(d)_ driver.
-* **limited_memory_each_object** _| int (default: 4096)_ `[V5]` Maximum size (bytes) of object stored in memory. Currently only supported by _Cookie_ driver.
-* **defaultTtl** _| int (default: 900)_ `[V5]` This option define a default ttl (time-to-live, in seconds) for item that has no specified expiration date/ttl.
-* **itemDetailedDate** _| bool (default: false)_ `[V5.1]` This option will define if the Items will make use of detailed dates such as Creation/modification date. Trying to access to these date without being explicitly enabled will throw a `LogicException`
+* **fallback** _| string|bool_  (default: false)`[>=V4.2]` A driver name used in case the main driver stopped working. E.g. a missing php extension.
+* **compress_data** _| bool  (default: false)_ `[>=V4.3]` Compress stored data, if the backend supports it. Currently only supported by _Memcache(d)_ driver.
+* **limited_memory_each_object** _| int (default: 4096)_ `[>=V4.2]` Maximum size (bytes) of object stored in memory. Currently only supported by _Cookie_ driver.
+* **defaultTtl** _| int (default: 900)_ `[>=V5]` This option define a default ttl (time-to-live, in seconds) for item that has no specified expiration date/ttl.
+* **itemDetailedDate** _| bool (default: false)_ `[>=V5.1]` This option will define if the Items will make use of detailed dates such as Creation/modification date. Trying to access to these date without being explicitly enabled will throw a `LogicException`
 
 ### Host/Authenticating options *
-* **host** _| string_ The host
-* **port** _| int_ The port
-* **username** _| string_ The username
-* **password** _| string_ The password
-* **timeout** _| int_ The timeout (in seconds)
+* **host** _| string (default: not set)_ The host
+* **port** _| int (default: not set)_ The port
+* **username** _| string (default: not set)_ The username
+* **password** _| string (default: not set)_ The password
+* **timeout** _| int (default: not set)_ The timeout (in seconds)
 
 These options differs depending the driver that you are using, see **/Examples** folder for more information about these options.
 
