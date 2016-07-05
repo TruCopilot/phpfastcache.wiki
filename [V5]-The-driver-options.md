@@ -8,10 +8,10 @@ PhpFastCache has some options that you may want to know before using them, here'
 \* Drivers like _Files_, _Sqlite_, _Leveldb_, etc.
 
 ### Global options
-* **fallback** _| string_ A driver name used in case the main driver stopped working. E.g. a missing php extension.
-* **compress_data** _| bool_ Compress stored data, if the backend supports it. Currently only supported by _Memcache(d)_ driver.
-* **limited_memory_each_object** _| int (default: 4096)_ Maximum size (bytes) of object stored in memory. Currently only supported by _Cookie_ driver.
-* **itemDetailedDate** _| bool (default: false)_ This option will define if the Items will make use of detailed dates such as Creation/modification date.
+* **fallback** _| string_ `[V5]` A driver name used in case the main driver stopped working. E.g. a missing php extension.
+* **compress_data** _| bool_ `[V5]` Compress stored data, if the backend supports it. Currently only supported by _Memcache(d)_ driver.
+* **limited_memory_each_object** _| int (default: 4096)_ `[V5]` Maximum size (bytes) of object stored in memory. Currently only supported by _Cookie_ driver.
+* **itemDetailedDate** _| bool (default: false)_ `[V5.1]` This option will define if the Items will make use of detailed dates such as Creation/modification date. Trying to access to these date without being explicitly enabled will throw a `LogicException`
 
 ### Host/Authenticating options *
 * **host** _| string_ The host
