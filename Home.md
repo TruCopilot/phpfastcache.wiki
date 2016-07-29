@@ -1,7 +1,7 @@
 ---------------------------
 Simple Yet Powerful PHP Caching Class
 ---------------------------
-More information at http://www.phpfastcache.com
+More information in [Wiki](https://github.com/PHPSocialNetwork/phpfastcache/wiki)
 One Class uses for All Cache. You don't need to rewrite your code many times again.
 
 
@@ -27,9 +27,8 @@ He's fresh, so feel free to report any bug or contribute to the code using pull 
 ---------------------------
 Not a "Traditional" Caching
 ---------------------------
-phpFastCache is not a traditional caching method which is keep read and write to files, sqlite or mass connections to memcache, redis, mongodb... phpFastCache use my unique caching method.
-When you use Files, and Sqlite, I am guarantee you still can get fast speed almost like memcache & redis for sure. Also, when you use Memcache / Memcached, your miss hits will be reduce.
-Different with normal caching methods which shared everywhere on internet, phpFastCache Lib reduce the high I/O load, and faster than traditional caching method at least x7 - 10 times.
+phpFastCache is not a traditional caching method which is keep read and write to files, sqlite or mass connections to memcache, redis, mongodb... Also, when you use Memcache / Memcached, your miss hits will be reduce.
+Different with normal caching methods which shared everywhere on internet, phpFastCache Lib reduce the high I/O load, and faster than traditional caching method at least x7 ~+ times.
 However, some time you still want to use traditional caching, we support them too.
 
 ```php
@@ -58,7 +57,7 @@ phpFastCache offers you a lot of useful APIs:
 - getKey() // Return the item identifier (key)
 - get() // The getter, obviously, return your cache object
 - set($value) // The setter, for those who missed it, put 0 meant cache it forever
-- expiresAfter($ttl) // Allow you to extends the lifetime of an entry without altering the value (formerly know as touch())
+- expiresAfter($ttl) // Allow you to extends the lifetime of an entry without altering the value (formerly known as touch())
 - expiresAt($expiration) // Sets the expiration time for this cache item (as a DateTimeInterface object)
 - increment($step = 1) // For integer that we can count on
 - decrement($step = 1) // Redundant joke...
@@ -75,11 +74,12 @@ phpFastCache offers you a lot of useful APIs:
 - getTagsAsString($separator = ', ') // Get the data a string separated by $separator
 - removeTag($tagName) // Remove a tag
 - removeTags(array $tagNames) // Remove some tags
-- getDataAsJsonString($option = 0, $depth = 512)// Return the data as a well-formatted json string
+- getDataAsJsonString()// Return the data as a well-formatted json string
 
 ### ItemPool API
 - getItem($key) // Retrieve an item and returns an empty item if not found
 - getItems(array $keys) // Retrieve one or more item and returns an array of items
+- getItemsAsJsonString(array $keys) // Returns A json string that represents an array of items
 - hasItem($key) // Tests if an item exists
 - deleteItem($key) // Delete an item
 - deleteItems(array $keys) // Delete one or more items
@@ -90,6 +90,7 @@ phpFastCache offers you a lot of useful APIs:
 - getStats() // Return the cache statistics as an object, useful for checking disk space used by the cache etc.
 - getItemsByTag($tagName) // Return items by a tag
 - getItemsByTags(array $tagNames) // Return items by some tags
+- getItemsByTagsAsJsonString(array $tagNames) // Returns A json string that represents an array of items by tags-based
 - deleteItemsByTag($tagName) // Delete items by a tag
 - deleteItemsByTags(array $tagNames) // Delete items by some tags
 - incrementItemsByTag($tagName, $step = 1) // Increment items by a tag
@@ -100,6 +101,10 @@ phpFastCache offers you a lot of useful APIs:
 - appendItemsByTags(array $tagNames, $data) // Append items by some tags
 - prependItemsByTag($tagName, $data) // Prepend items by a tag
 - prependItemsByTags(array $tagNames, $data) // Prepend items by some tags
+- detachItem($item) // Detach an item from the pool
+- detachAllItems($item) // Detach all items from the pool
+- attachItem($item) // (Re-)attach an item to the pool
+- isAttached($item) // Verify if an item is (still) attached
 
 Also support Multiple calls, Tagging, Setup Folder for caching. Look at our examples folders.
 
@@ -167,4 +172,4 @@ echo implode('<br />', $CachedString->get());// Will echo your product list
 For curious developpers, there is a lot of others available examples [here](https://github.com/khoaofgod/phpFastCache/tree/final/examples).
 
 #### :boom: phpFastCache support
-Found an issue or had an idea ? Come here [here](https://github.com/PHPSocialNetwork/phpfastcache/issues) and let us know !
+Found an issue or had an idea ? Come [here](https://github.com/PHPSocialNetwork/phpfastcache/issues) and let us know !
