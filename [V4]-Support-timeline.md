@@ -7,3 +7,5 @@ Find below the timeline of the V4:
 
 We strongly encourage you to update your code to be V5 compatible.
 A wiki page will be coming soon available to help you to migrate your code.
+
+EDIT: [It's here](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV4%5D-Migrating-your-code-to-the-V5) :)
