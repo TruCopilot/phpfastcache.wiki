@@ -10,7 +10,7 @@ You can extend a specific driver like this:
 |      Method                   |        Description                                                                                                                 |
 |-------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
 | getInfo():_string_              |  Return a quick information about the driver instance                                                                              |
-| getSize():_int_                 |  Return the size taken by the driver instance (in bytes)                                                                           |
+| getSize():_int_                 |  Return the approximate size taken by the driver instance (in bytes)                                                                           |
 | getData:_array_                 |  Return an array of item keys used by this driver instance                                                                         |
 | getRawData:_mixed_              |  Return a bunch of random data provided by the driver himself. Any type can be provided, generally an array however                |
 |                               |                                                                                                                                    |
