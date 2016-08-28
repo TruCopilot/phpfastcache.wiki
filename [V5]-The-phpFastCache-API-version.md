@@ -6,7 +6,7 @@ namespace MyCustom\Project;
 
 use phpFastCache\Api;
 
-$apiVersion = Api::getApiVersion();//Return a sematic versioning as per http://semver.org/
+$apiVersion = Api::getApiVersion();//Return a semantic versioning as per http://semver.org/
 $apiChangelog = Api::getChangelog();// Return a string-formatted changelog
 
 ```
