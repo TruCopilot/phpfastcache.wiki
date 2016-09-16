@@ -51,6 +51,21 @@ List of active events:
     - *ExtendedCacheItemPoolInterface::getItemsByTag()*
     - *ExtendedCacheItemPoolInterface::getItemsAsJsonString()*
 
+- onCacheDeleteItem(*Callable* **$callback**)
+  - **Callback arguments**
+    - *ExtendedCacheItemPoolInterface* **$itemPool**
+    - *ExtendedCacheItemInterface* **$item**
+  - **Scope**
+    - ItemPool
+  - **Description**
+    - Allow you to manipulate an item after being deleted. :exclamation: **Caution** The provided item is in pool detached-state.
+  - **Risky Circular Methods**
+    - *ExtendedCacheItemPoolInterface::deleteItem()*
+    - *ExtendedCacheItemPoolInterface::getItem()*
+    - *ExtendedCacheItemPoolInterface::getItems()*
+    - *ExtendedCacheItemPoolInterface::getItemsByTag()*
+    - *ExtendedCacheItemPoolInterface::getItemsAsJsonString()*
+
 - onCacheSaveItem(*Callable* **$callback**)
   - **Callback arguments**
     - *ExtendedCacheItemPoolInterface* **$itemPool**
