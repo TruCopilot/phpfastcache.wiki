@@ -112,6 +112,18 @@ List of active events:
     - *ExtendedCacheItemPoolInterface::clear()*
     - *ExtendedCacheItemPoolInterface::clean()*
 
+- onCacheWriteFileOnDisk(*Callable* **$callback**)
+  - **Callback arguments**
+    - *ExtendedCacheItemPoolInterface* **$itemPool**
+    - *string* **$file**
+    - *bool* **$secureFileManipulation**
+  - **Scope**
+    - ItemPool
+  - **Description**
+    - Allow you to get notified when a file is written on disk.
+  - **Risky Circular Methods**
+    - *ExtendedCacheItemPoolInterface::writefile()*
+
 - onCacheItemSet(*Callable* **$callback**)
   - **Callback arguments**
     - *ExtendedCacheItemInterface* **$item**
