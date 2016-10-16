@@ -4,7 +4,7 @@ PhpFastCache offers you some custom Exception to help you to manage there error 
  * **Description**: Generally trowed when a core-related error appears, or when an unclassified kind of error appears.
  * **Version**: `V5, V6`
 * _\phpFastCache\Exceptions\phpFastCacheDriverCheckException_
- * **Description**: Only trowed when a driver cannot be initialized.
+ * **Description**: Only trowed when a driver cannot get initialized.
  * **Version**: `V5, V6`
 * _\phpFastCache\Exceptions\phpFastCacheDriverException_
  * **Description**: Only trowed when a driver encountered an issue which is not related to initialization.
