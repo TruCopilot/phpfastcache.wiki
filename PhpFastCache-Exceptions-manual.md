@@ -12,3 +12,8 @@ PhpFastCache offers you some custom Exception to help you to manage there error 
 * _\phpFastCache\Exceptions\phpFastCacheIOException_
  * **Description**: Only trowed when an I/O operation has failed. Few drivers can trigger this kind of exception: Files, Leveldb, Sqlite
  * **Version**: `V6`
+* _\phpFastCache\Exceptions\phpFastCacheRootException_
+ * **Description**: The root Exception of all Exception above. This allow you to catch any PhpFastCache-related exception.
+ * **Version**: `V6`
+
+⚠️ Please note that as of the V6, **all** Exceptions make extends of **\phpFastCache\Exceptions\phpFastCacheRootException**
