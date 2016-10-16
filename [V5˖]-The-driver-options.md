@@ -4,6 +4,7 @@ PhpFastCache has some options that you may want to know before using them, here'
 * **default_chmod** _| int>octal (default: 0777)_ `[>=V4]` This option will define the chmod used to write driver cache files. 
 * **securityKey** _| string (default: 'auto')_ `[>=V4]` A security key that define the subdirectory name.
 * **htaccess** _| bool  (default: true)_ `[>=V4]` Option designed to (dis)allow the auto-generation of .htaccess.
+* **secureFileManipulation** _| bool  (default: false)_ `[>=V6]` (Files only) This option enforces a strict I/O manipulation policy by adding more integrity checks. This option may slow down the write operations, therefore you must use it with caution.
 
 \* Drivers like _Files_, _Sqlite_, _Leveldb_, etc.
 
