@@ -121,7 +121,7 @@
 - Improved travis tests efficiency
 - Updated Wincache Info driver
 
-## 5.0.0-beta1
+## 5.0.0-beta1 ##
 - Fixed Ssdb cache clear
 - Fixed recursive directory creation with Sqlite and Files drivers.
 - Fixed an issue on windows when the securityKey is not specified and the host has a non-standard http port. (Thanks @ylorant)
