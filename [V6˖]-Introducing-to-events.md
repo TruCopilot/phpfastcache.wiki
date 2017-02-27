@@ -124,6 +124,22 @@ List of active events:
   - **Risky Circular Methods**
     - *ExtendedCacheItemPoolInterface::writefile()*
 
+- onCacheGetItemInSlamBatch(*Callable* **$callback**)
+  - **Callback arguments**
+    - *ExtendedCacheItemPoolInterface* **$itemPool**
+    - *ItemBatch* **$driverData**
+    - *int* **$cacheSlamsSpendSeconds**
+  - **Scope**
+    - ItemPool
+  - **Description**
+    - Allow you to get notified each time a batch loop is looping
+  - **Risky Circular Methods**
+    - *ExtendedCacheItemPoolInterface::deleteItem()*
+    - *ExtendedCacheItemPoolInterface::getItem()*
+    - *ExtendedCacheItemPoolInterface::getItems()*
+    - *ExtendedCacheItemPoolInterface::getItemsByTag()*
+    - *ExtendedCacheItemPoolInterface::getItemsAsJsonString()*
+
 - onCacheItemSet(*Callable* **$callback**)
   - **Callback arguments**
     - *ExtendedCacheItemInterface* **$item**
