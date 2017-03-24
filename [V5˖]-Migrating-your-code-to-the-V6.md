@@ -96,7 +96,7 @@ try{
 ```
 
 #### :alarm_clock: Now:
-This has been changed you now MUST catch `\phpFastCache\Exceptions\phpFastCacheInvalidArgumentException` interface
+This has been changed you now MUST catch `\phpFastCache\Exceptions\phpFastCacheInvalidArgumentException` class
 
 ```php
 namespace My\Custom\Project;
@@ -111,6 +111,40 @@ try{
 
 ```
 :warning: Please note that `\phpFastCache\Exceptions\phpFastCacheInvalidArgumentException` implements `\Psr\Cache\InvalidArgumentException` as per PSR-6.
+
+### Catching \LogicException
+
+#### :clock1: Then:
+Code used to catch a `\LogicException`. 
+
+```php
+namespace My\Custom\Project;
+
+$instance = CacheManager::getInstance('Files');
+
+try{
+    $item = $instance->getItem(array());
+}catch(\LogicException $e){
+    //Catched exception code
+}
+
+```
+
+#### :alarm_clock: Now:
+This has been changed you now MUST catch `\phpFastCache\Exceptions\phpFastCacheLogicException` interface
+
+```php
+namespace My\Custom\Project;
+
+$instance = CacheManager::getInstance('Files');
+
+try{
+    $item = $instance->getItem(array());
+}catch(\phpFastCache\Exceptions\phpFastCacheLogicException $e){
+    //Catched exception code
+}
+
+```
 
 ### Allowed characters in key identifier
 :warning: As of the V6, the following characters can not longer being a part of the key identifier: `{}()/\@:`
@@ -154,3 +188,13 @@ if($instance instanceof \phpFastCache\Core\Pool\ExtendedCacheItemPoolInterface)
 }
 
 ```
+
+### Mongodb driver has changed
+:warning: As of the V6, the Mongodb driver has been updated
+
+#### :clock1: Then:
+In the V5 the driver was making use of of the [deprecated class Mongo](http://php.net/manual/fr/class.mongo.php).
+
+#### :alarm_clock: Now:
+In the V6 we made an important change: We now make use of [Mongodb Driver](http://php.net/manual/fr/set.mongodb.php)
+Only your code configuration will have to be updated, PhpFastCache manages all the abstract couch by itself.
