@@ -2,7 +2,6 @@ Sometimes you may need to use a lot of conditional statement based on a cache en
 
 As of the V6 an helper is now available to make those operations easier:
 
-### Getting statistics of all instanced drivers:
 
 ```php
 <?php
