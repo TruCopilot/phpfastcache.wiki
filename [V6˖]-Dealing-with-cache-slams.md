@@ -27,7 +27,7 @@ Request #2: Exiting...
 ```
 See what happened ? The cache has been overwritten immediately due to the high spend time of the request #1 used to write into the cache.
 
-To reduce significantly this risk, the V6 introduce an option called **preventCacheSlams** (disabled by default).
+To reduce significantly this risk, the V6 introduces an option called **preventCacheSlams** (disabled by default).
 This option aims to informs the concurrent requests that a "write operation" is in progress by writing a small "batch entity" into the cache before writing the huge set of data. 
 The concurrent requests when trying to work on the same cache item will receive a "batch entity" that tell them to wait for a specified time configurable with the option **cacheSlamsTimeout**
 
