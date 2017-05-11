@@ -1,3 +1,65 @@
+## 6.0.0-rc4 ##
+- Added parameter type hint to Psr16Adapter constructor (@ElGigi)
+- Added Help to Couchdb and Predis drivers (@Geolim4)
+- Added cache conditional helper (@Geolim4)
+- Added migration directory (@Geolim4)
+- Fixed #445 // Setting a host/port for Memcached (@Geolim4)
+- Fixed issue in mongoDb driver (@Geolim4)
+- Updated htaccess generator code to be "Apache >= 2.4" compatible (@ElGigi)
+- Updated Travis' dependencies installer (@Geolim4)
+- Updated composer.lock (@Geolim4)
+- Moved Predis/CouchDb from "required dependencies" to "suggested dependencies" (@ElGigi, @ylorant, @Geolim4)
+- Normalized `phpFastCache\Entities\DriverStatistic` class name (@Geolim4)
+- Enforcing `$driverName` to be a string on CacheManager (@Geolim4)
+- Pulled out Couchdb dependency to our own one (@Geolim4)
+
+## 6.0.0-rc3 ##
+- **Added cache slams protection (@Geolim4)**
+- Added more descriptive message in exception #441 (@Geolim4)
+- Replaced \InvalidArgumentException occurrences with phpFastCacheInvalidArgumentException (@Geolim4)
+- Replaced \LogicException occurrences with phpFastCacheLogicException (@Geolim4)
+- Added "@return static" to "setEventManager" method interface(@Geolim4)
+
+## 6.0.0-rc2 ##
+- **Added Couchdb driver, yay !**   (@Geolim4)
+- **Added configuration validator** (@Geolim4)
+- Added custom key hash function (@Geolim4)
+- Updated Mongodb driver to use Mongodb driver instead of Mongo class. (@Geolim4)
+- Updated composer.lock (@Geolim4)
+- Updated API version to 1.2.5 (@Geolim4)
+- Updated private methods to protected (@Geolim4)
+- Updated method name: setChmodAuto => getDefaultChmod (@Geolim4)
+- Updated documentation (@westy92)
+- Fixed critical bug after item deletion: The item kept in memory was not reset. (@Geolim4)
+- Fixed php compile error   (@Geolim4)
+- Fixed Clean/delete parent cache directory if it empty after call deleteItem()/deleteItems() (@landy2005 )
+- Fixed issue #423 // Couchbase key must not exceed 250 bytes (@Geolim4)
+- Fixed issue #425 // Devfalse or Devtrue driver not working (@Geolim4)
+- Fixed CouchBase settings array (@git-webmaster)
+- Removed unused index.html (@Geolim4)
+
+## 6.0.0-rc1 ##
+- **Added Cassandra Driver**
+- **Added Psr16 support, yay !**
+- Added getHelp() method to provides basic help about a specific driver
+- Added missing copyright header + Fixed PhpDoc comment
+- Removed deprecated ArrayAccess compatibility for driverStatistic entity
+- Removed deprecated method IOHelperTrait::isExpired()
+- Removed clear() method as planned, replaced by clean()
+- Updated double quotes to be safely replaced by simple quotes
+- Updated composer to add Cassandra mentions
+- Updated readme & docs for Cassandra driver
+- Updatred tests to not be tested by scrutinizer  
+- Updated \InvalidArgumentException to \phpFastCache\Exceptions\phpFastCacheInvalidArgumentException
+- Removed unused imports + LevelDb Stub hint fix
+- Removed extra argument in tests
+- Removed extra new line
+- Added Unsupported key characters specifications
+- Fixed mistakes on readme.md
+- Fixed #417
+- Fixed #414
+- Fixed method call case on predis driver
+
 ## 6.0.0-beta2 ##
 - Fixed #411
 - Fixed #406
