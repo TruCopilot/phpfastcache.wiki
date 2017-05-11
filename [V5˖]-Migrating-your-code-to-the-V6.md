@@ -1,5 +1,5 @@
 > ---------------------------------------------------------------------------------------------
-> #### :warning: This wiki page applies to the **V6** which is still in development :warning:
+> #### :warning: This wiki page applies to the **V6** which has been release May 2017 :warning:
 > ---------------------------------------------------------------------------------------------
 
 Because the V6 is not backward compatible with the V5, here's a guide to help you to migrate your code:
