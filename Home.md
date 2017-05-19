@@ -1,3 +1,4 @@
+
 ---------------------------
 Simple Yet Powerful PHP Caching Class
 ---------------------------
@@ -10,14 +11,14 @@ One Class uses for All Cache. You don't need to rewrite your code many times aga
 
 |   Regular drivers  | High performances drivers | Development drivers |
 |--------------------|---------------------------|---------------------|
-|  `Apc(u)`          | `Cassandra` **(V6)**      | `Devnull`           |
+|  `Apc(u)`          | `Cassandra`               | `Devnull`           |
 |  `Cookie`          | `CouchBase`               | `Devfalse`          |
-|  `Files`           | `Mongodb`                 | `Devtrue`           |
-|  `Leveldb`         | `Predis`                  | `Memstatic`         |
-|  `Memcache(d)`     | `Redis`                   |                     |
-|  `Sqlite`          | `Ssdb`                    |                     |
-|  `Wincache`        | `Zend Memory Cache`       |                     |
-|  `Xcache`          |                           |                     |
+|  `Files`           | `Couchdb`                 | `Devtrue`           |
+|  `Leveldb`         | `Mongodb`                 | `Memstatic`         |
+|  `Memcache(d)`     | `Predis`                  |                     |
+|  `Sqlite`          | `Redis`                   |                     |
+|  `Wincache`        | `Ssdb`                    |                     |
+|  `Xcache`          | `Zend Memory Cache`       |                     |
 |  `Zend Disk Cache` |                           |                     |
 
 \* Driver descriptions available in DOCS/DRIVERS.md
@@ -96,31 +97,31 @@ phpFastCache offers you a lot of useful APIs:
 - deleteItem($key) // Deletes an item
 - deleteItems(array $keys) // Deletes one or more items
 - save(CacheItemInterface $item) // Persists a cache item immediately
-- saveMultiple(...$items) // Persists multiple cache items immediately **(V6)**
+- saveMultiple(...$items) // Persists multiple cache items immediately
 - saveDeferred(CacheItemInterface $item); // Sets a cache item to be persisted later
 - commit(); // Persists any deferred cache items
 - clear() // Allows you to completely empty the cache and restart from the beginning
-- getHelp() // Provides a very basic help for a specific driver **(V6)**
+- getHelp() // Provides a very basic help for a specific driver
 - getStats() // Returns the cache statistics as an object, useful for checking disk space used by the cache etc.
 - getItemsByTag($tagName) // Returns items by a tag
 - getItemsByTags(array $tagNames) // Returns items by one of multiple tag names
-- getItemsByTagsAll(array $tagNames) // Returns items by all of multiple tag names **(V6)**
+- getItemsByTagsAll(array $tagNames) // Returns items by all of multiple tag names
 - getItemsByTagsAsJsonString(array $tagNames) // Returns A json string that represents an array of items corresponding to given tags
 - deleteItemsByTag($tagName) // Deletes items by a tag
 - deleteItemsByTags(array $tagNames) // Deletes items  by one of multiple tag names
-- deleteItemsByTagsAll(array $tagNames) // Deletes items by all of multiple tag names **(V6)**
+- deleteItemsByTagsAll(array $tagNames) // Deletes items by all of multiple tag names
 - incrementItemsByTag($tagName, $step = 1) // Increments items by a tag
 - incrementItemsByTags(array $tagNames, $step = 1) // Increments items by one of multiple tag names
-- incrementItemsByTagsAll(array $tagNames, $step = 1) // Increments items by all of multiple tag names **(V6)**
+- incrementItemsByTagsAll(array $tagNames, $step = 1) // Increments items by all of multiple tag names
 - decrementItemsByTag($tagName, $step = 1) // Decrements items by a tag
 - decrementItemsByTags(array $tagNames, $step = 1) // Decrements items by one of multiple tag names
-- decrementItemsByTagsAll(array $tagNames, $step = 1) // Decrements items by all of multiple tag names **(V6)**
+- decrementItemsByTagsAll(array $tagNames, $step = 1) // Decrements items by all of multiple tag names
 - appendItemsByTag($tagName, $data) // Appends items by a tag
 - appendItemsByTags(array $tagNames, $data) // Appends items by one of multiple tag names
-- appendItemsByTagsAll(array $tagNames, $data) // Appends items by all of multiple tag names **(V6)**
+- appendItemsByTagsAll(array $tagNames, $data) // Appends items by all of multiple tag names
 - prependItemsByTag($tagName, $data) // Prepends items by a tag
 - prependItemsByTags(array $tagNames, $data) // Prepends items by one of multiple tag names
-- prependItemsByTagsAll(array $tagNames, $data) // Prepends items by all of multiple tag names **(V6)**
+- prependItemsByTagsAll(array $tagNames, $data) // Prepends items by all of multiple tag names
 - detachItem($item) // Detaches an item from the pool
 - detachAllItems($item) // Detaches all items from the pool
 - attachItem($item) // (Re-)attaches an item to the pool
@@ -130,7 +131,44 @@ phpFastCache offers you a lot of useful APIs:
 It also supports multiple calls, Tagging, Setup Folder for caching. Look at our examples folders for more information.
 
 ---------------------------
-**[V6]** Introducing to events
+Want to keep it simple ?
+---------------------------
+:sweat_smile: Good news, as of the V6, a Psr16 adapter is provided to keep the cache simplest using very basic getters/setters:
+
+- get($key, $default = null);
+- set($key, $value, $ttl = null);
+- delete($key);
+- clear();
+- getMultiple($keys, $default = null);
+- setMultiple($values, $ttl = null);
+- deleteMultiple($keys);
+- has($key);
+
+Basic usage:
+```php
+use phpFastCache\Helper\Psr16Adapter;
+
+$Psr16Adapter = new Psr16Adapter($defaultDriver);
+
+if(!$Psr16Adapter->has('test-key')){
+    // Setter action
+    $data = 'lorem ipsum';
+    $Psr16Adapter->set('test-key', 'lorem ipsum', 300);// 5 minutes
+}else{
+    // Getter action
+    $data = $Psr16Adapter->get('test-key');
+}
+
+
+/**
+* Do your stuff with $data
+*/
+```
+
+Internally, the Psr16 adapter calls the PhpFastCache Api via the cache manager. 
+
+---------------------------
+Introducing to events
 ---------------------------
 
 :mega: As of the V6, PhpFastCache provides an event mechanism.
@@ -169,6 +207,17 @@ EventManager::getInstance()->unbindEventCallback('onCacheGetItem', 'myCallbackNa
 ```
 
 More information about the implementation and the events available on the [Wiki](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV6%5D-Introducing-to-events)
+
+---------------------------
+Introducing new helpers
+---------------------------
+:books: As of the V6, PhpFastCache provides some helpers to make your code easier.
+
+- The [ActOnAll Helper](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV6%CB%96%5D-Act-on-all-instances) to help you to act on multiple instance at once.
+- The [CacheConditional Helper](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV6%CB%96%5D-Cache-Conditional) to help you to make the basic conditional statement more easier.
+- The [Psr16 adapter](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV6%CB%96%5D-Psr16-adapter) to keep it simple as explained above.
+
+May more will come in the future, feel free to contribute !
 
 ---------------------------
 As Fast To Implement As Opening a Beer
@@ -217,7 +266,7 @@ if (is_null($CachedString->get())) {
 
 } else {
     echo "READ FROM CACHE // ";
-    echo $CachedString->get()[0];// Will prints 'First product'
+    echo $CachedString->get()[0];// Will print 'First product'
 }
 
 /**
@@ -231,7 +280,7 @@ echo implode('<br />', $CachedString->get());// Will echo your product list
 * See the file examples/withoutComposer.php for more information.
 
 #### :zap: Step 3: Enjoy ! Your website is now faster than lightning !
-For curious developpers, there is a lot of other examples available  [here](https://github.com/PHPSocialNetwork/phpfastcache/tree/final/examples).
+For curious developpers, there is a lot of other examples available  [here](https://github.com/PHPSocialNetwork/phpfastcache/tree/final/docs/examples).
 
 #### :boom: phpFastCache support
 Found an issue or have an idea ? Come [here](https://github.com/PHPSocialNetwork/phpfastcache/issues) and let us know !
