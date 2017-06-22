@@ -18,7 +18,7 @@ if(!$Psr16Adapter->has('test-key')){
     $nastyStuff = 'Database/webservice/etc operations';
     $Psr16Adapter->set('test-key', $nastyStuff);
 }else{
-    $value = $Psr16Adapter->get('test-key'));
+    $value = $Psr16Adapter->get('test-key');
 }
 
 ```
