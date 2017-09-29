@@ -1,8 +1,24 @@
 > ---------------------------------------------------------------------------------------------
-> #### :warning: This wiki page applies to the **V6** which has been release May 2017 :warning:
+> #### :warning: This wiki page applies to the **V6** which has been released May 2017 :warning:
 > ---------------------------------------------------------------------------------------------
 
 Because the V6 is not backward compatible with the V5, here's a guide to help you to migrate your code:
+
+### Third party libraries are no longer required
+:warning: As of the V6, the third party libraries are no longer required but suggested.
+This list includes:
+
+- "predis/predis"
+- "mongodb/mongodb"
+- "phpfastcache/phpssdb"
+- "phpfastcache/couchdb"
+
+#### :clock1: Then:
+The composer install/update was enough to pull dependencies
+
+#### :alarm_clock: Now:
+Specify your required "suggested" dependencies by hands:
+`composer require phpfastcache/phpssdb`
 
 
 ### Type hint of Driver instances
