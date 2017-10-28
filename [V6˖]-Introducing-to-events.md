@@ -1,3 +1,3 @@
 Hello curious visitor !
 
-This Wiki pas has been moved [here](https://github.com/PHPSocialNetwork/phpfastcache/blob/final/docs/EVENTS.md)
+This Wiki page has been moved [here](https://github.com/PHPSocialNetwork/phpfastcache/blob/final/docs/EVENTS.md)
