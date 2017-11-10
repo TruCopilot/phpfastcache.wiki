@@ -8,12 +8,12 @@ Find below the timeline statuses:
 - January 2018: End of life, stopping bugfix + security support
 
 ### V5
-- January 2018: Stopping improvement and freezing the v4 functionalities
+- January 2018: Stopping improvement and freezing the v5 functionalities
 - July 2018: End of support, stopping bugfix support except security issues
 - July 2019: End of life, stopping bugfix + security support
 
 ### V6
-- January 2019: Stopping improvement and freezing the v4 functionalities
+- January 2019: Stopping improvement and freezing the v6 functionalities
 - July 2020: End of support, stopping bugfix support except security issues
 - July 2021: End of life, stopping bugfix + security support
 
