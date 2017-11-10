@@ -18,6 +18,6 @@ Find below the timeline statuses:
 - July 2021: End of life, stopping bugfix + security support
 
 ### V7
-- Not yet released, probably around July 2018
+- Currently in development, will be probably released around summer 2018
 
 ![sans titre](https://cloud.githubusercontent.com/assets/1332071/25974201/0abffc4e-36a8-11e7-8be5-a2ccb0003c96.png)
