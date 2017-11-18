@@ -1,1 +1,0 @@
-> ###### :book::five: This Wiki apply to the version 5 or greater of phpFastCache
