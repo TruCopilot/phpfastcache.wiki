@@ -46,7 +46,7 @@ if($cacheValue === $RandomCacheValue . '-1337'){
 ```
 
 :warning: Until the V7 the cache conditional does not allow you to set a custom expiration time. It's relying to the default cache configuration **defaultTtl**. See the [drivers options](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV4%CB%96%5D-The-driver-options) page for more information.
-As of the V7 there's a thirst argument available to `CacheConditional::get` to pass an optional Int|\DateInterval parameter:
+As of the V7 there's a third argument available to `CacheConditional::get` to pass an optional Int|\DateInterval parameter:
 
 ```php
 <?php
