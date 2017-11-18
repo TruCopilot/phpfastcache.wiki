@@ -45,4 +45,43 @@ if($cacheValue === $RandomCacheValue . '-1337'){
 
 ```
 
-:warning: The cache conditional does not allow you to set a custom expiration time. It's relying to the default cache configuration **defaultTtl**. See the [drivers options](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV4%CB%96%5D-The-driver-options) page for more information.
+:warning: Until the V7 the cache conditional does not allow you to set a custom expiration time. It's relying to the default cache configuration **defaultTtl**. See the [drivers options](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV4%CB%96%5D-The-driver-options) page for more information.
+As of the V7 there's a thirst argument available to `CacheConditional::get` to pass an optional Int|\DateInterval parameter:
+
+```php
+<?php
+
+/**
+ * @author Khoa Bui (khoaofgod)  <khoaofgod@gmail.com> http://www.phpfastcache.com
+ * @author Georges.L (Geolim4)  <contact@geolim4.com>
+ */
+
+use phpFastCache\CacheManager;
+use phpFastCache\Helper\CacheConditionalHelper as CacheConditional;
+use phpFastCache\Helper\TestHelper;
+use Psr\Cache\CacheItemPoolInterface;
+
+chdir(__DIR__);
+require_once __DIR__ . '/../src/autoload.php';
+$testHelper = new TestHelper('Cache Promise');
+$defaultDriver = (!empty($argv[ 1 ]) ? ucfirst($argv[ 1 ]) : 'Files');
+$cacheInstance = CacheManager::getInstance($defaultDriver, []);
+$cacheKey = 'cacheKey';
+$RandomCacheValue = str_shuffle(uniqid('pfc', true));
+$customTtl = 60;
+
+
+$cacheValue = (new CacheConditional($cacheInstance))->get($cacheKey, function() use ($cacheKey, $testHelper, $RandomCacheValue){
+
+    /**
+     * Here's your database/webservice/etc stuff
+     */
+
+    return $RandomCacheValue . '-1337';
+}; $customTtl);
+
+```
+
+
+
+
