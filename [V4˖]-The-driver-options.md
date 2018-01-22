@@ -27,6 +27,7 @@ PhpFastCache has some options that you may want to know before using them, here'
 * **username** _| string (default: not set)_ The username
 * **password** _| string (default: not set)_ The password
 * **timeout** _| int (default: not set)_ The timeout (in seconds)
+* **servers** _| array (default: not set)_ Array of servers. Exclusive to Memcache(d)
 
 These options differs depending the driver that you are using, see **/Examples** folder for more information about these options.
 
