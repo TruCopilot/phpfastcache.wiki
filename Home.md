@@ -1,4 +1,3 @@
-
 ---------------------------
 Simple Yet Powerful PHP Caching Class
 ---------------------------
