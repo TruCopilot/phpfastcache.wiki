@@ -70,16 +70,14 @@ $cacheKey = 'cacheKey';
 $RandomCacheValue = str_shuffle(uniqid('pfc', true));
 $customTtl = 60;
 
-
-$cacheValue = (new CacheConditional($cacheInstance))->get($cacheKey, function() use ($cacheKey, $testHelper, $RandomCacheValue){
+$cacheValue = (new CacheConditional($cacheInstance))->get($cacheKey, function () use ($RandomCacheValue) {
 
     /**
      * Here's your database/webservice/etc stuff
      */
 
     return $RandomCacheValue . '-1337';
-}; $customTtl);
-
+}, $customTtl);
 ```
 
 
