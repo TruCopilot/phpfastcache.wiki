@@ -10,7 +10,7 @@ use Phpfastcache\Drivers\Fakefiles\Config;
 
 $driverName = 'Fakefiles';
 $className = \Phpfastcache\Drivers\Fakefiles\Driver::class;
-CacheManager::addCustomDriver('Fakefiles', $className);
+CacheManager::addCustomDriver($driverName, $className);
 $cacheInstance = CacheManager::getInstance($driverName, new Config(['customOption' => true]));
 
 ```
