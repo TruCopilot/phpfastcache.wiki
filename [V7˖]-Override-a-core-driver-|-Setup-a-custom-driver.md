@@ -33,7 +33,7 @@ use Phpfastcache\Drivers\Fakefiles\Config;
 
 $driverName = 'Files';
 $className = \Phpfastcache\DriverTest\Files2\Driver::class;
-CacheManager::addCoreDriverOverride(driverName, $className);
+CacheManager::addCoreDriverOverride($driverName, $className);
 $cacheInstance = CacheManager::getInstance($driverName, new Config(['customOption' => true]));
 
 ```
