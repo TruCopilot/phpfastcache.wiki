@@ -14,7 +14,8 @@ CacheManager::addCustomDriver('Fakefiles', $className);
 $cacheInstance = CacheManager::getInstance($driverName, new Config(['customOption' => true]));
 
 ```
-The only requirement is that `$className` MUST implements `\Phpfastcache\Core\Pool\ExtendedCacheItemPoolInterface`
+The only requirement is that `$className` MUST implements `\Phpfastcache\Core\Pool\ExtendedCacheItemPoolInterface`.
+
 Once you done you can remove \* the custom driver easily:
 ```php
 <?php
