@@ -37,7 +37,7 @@ CacheManager::addCoreDriverOverride($driverName, $className);
 $cacheInstance = CacheManager::getInstance($driverName, new Config(['customOption' => true]));
 
 ```
-Here too `$className` MUST implements `\Phpfastcache\Core\Pool\ExtendedCacheItemPoolInterface` however you are not required to extends the base class provided by the Phpfastcache core although is is a recommended practice.
+However, here `$className` MUST extends the base class provided by the Phpfastcache core (which implicitly implements `\Phpfastcache\Core\Pool\ExtendedCacheItemPoolInterface`).
 
 Once you done you can remove \* the driver override easily:
 ```php
