@@ -4,7 +4,6 @@ Find below the release timelines:
 
 ***
 ### V4 (February 2016)
-- 
 - January 2017: Stopping improvement and freezing the v4 functionalities
 - July 2017: End of support, stopping bugfix support except security issues
 - January 2018: End of life, stopping bugfix + security support
