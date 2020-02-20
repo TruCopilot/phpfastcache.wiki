@@ -1,3 +1,7 @@
+## :warning: Please note that this feature has been removed as of the V8
+:warning: It's been replaced by aggregated cluster support, [see migration guide](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV7%CB%96%5D-Migrating-your-code-to-the-V8#removal-of-fallback-feature)
+
+------------------
 In some case you want to be sure that a fallback cache is available if the main one fails for some reasons.
 The code is pretty simple:
 
