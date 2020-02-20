@@ -19,6 +19,7 @@ To introduce yourself to Phpfastcache, check out the inevitable [README.md](http
 * [V5 Changelog](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV5%5D-Changelog)
 * [V6 Changelog](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV6%5D-Changelog)
 * [V7 Changelog](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV7%5D-Changelog)
+* V8 Changelog (Soon)
 
 ### Dig deeper with Phpfastcache
 * [Introducing to events](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV6%CB%96%5D-Introducing-to-events)
