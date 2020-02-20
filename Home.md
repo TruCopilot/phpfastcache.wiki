@@ -2,13 +2,11 @@
 
 You will find here the resources you need to quietly implements Phpfastcache in your project.
 
-* The inevitable [README.md](https://github.com/PHPSocialNetwork/phpfastcache/blob/master/README.md)
-* [Disabling PhpFastCache (or turning off the cache)](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV5%CB%96%5D-Disabling-PhpFastCache)
-[Fetching all keys](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV5%CB%96%5D-Fetching-all-keys)
+To introduce yourself to Phpfastcache, check out the inevitable [README.md](https://github.com/PHPSocialNetwork/phpfastcache/blob/master/README.md)
 
 ### The Good practices:
 * [Why calling getInstance() each time is a bad practice ?](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV5%5D-Why-calling-getInstance()-each-time-is-a-bad-practice-%3F)
-[Unsupported characters in key identifiers](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV6%CB%96%5D-Unsupported-characters-in-key-identifiers)
+* [Unsupported characters in key identifiers](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV6%CB%96%5D-Unsupported-characters-in-key-identifiers)
 * [Check out the global support timeline ](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV4%CB%96%5D-Global-support-timeline)
 
 ### Migrating your code:
@@ -17,10 +15,17 @@ You will find here the resources you need to quietly implements Phpfastcache in 
 * [From V6 to V7](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV6%CB%96%5D-Migrating-your-code-to-the-V7)
 * [From V7 to V8](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV7%CB%96%5D-Migrating-your-code-to-the-V8)
 
+### Review our "comprehensive changelog":
+* [V5 Changelog](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV5%5D-Changelog)
+* [V6 Changelog](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV6%5D-Changelog)
+* [V7 Changelog](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV7%5D-Changelog)
+
 ### Dig deeper with Phpfastcache
 * [Introducing to events](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV6%CB%96%5D-Introducing-to-events)
+* [Disabling PhpFastCache (or turning off the cache)](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV5%CB%96%5D-Disabling-PhpFastCache)
+* [Fetching all keys](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV5%CB%96%5D-Fetching-all-keys)
 * [Check out the configuration options (settings)](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV4%CB%96%5D-Configuration-Options)
 * [The "Exception hierarchy" manual](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV5%CB%96%5D-PhpFastCache-Exceptions-manual)
 * [Implement your own cache backends](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV7%CB%96%5D-Override-a-core-driver-%7C-Setup-a-custom-driver)
-* [Configuring a fallback cache backend](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV5%CB%96%5D-Configuring-a-fallback-driverConfiguring a fallback driver)
-* [try aggregated cache cluster](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV8%CB%96%5D-Aggregated-cache-cluster)
+* [Configuring a fallback cache backend](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV5%CB%96%5D-Configuring-a-fallback-driver)
+* [Try aggregated cache cluster](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV8%CB%96%5D-Aggregated-cache-cluster)
