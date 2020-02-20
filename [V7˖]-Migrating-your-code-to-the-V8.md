@@ -64,6 +64,12 @@ Calling `CacheManager::getStaticSystemDrivers()`
 #### :alarm_clock: Now:
 Replaced by `CacheManager::getDriverList()`
 
+#### :clock1: Then:
+The helper `ActOnAll` used to be useful to act on all instance 
+
+#### :alarm_clock: Now:
+The "ActOnAll Helper" have been removed in profit of aggregated cluster support
+
 ------
 More infos in our comprehensive [changelog](./../../CHANGELOG.md).
 
