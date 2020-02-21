@@ -31,6 +31,7 @@ You will find here the resources you need to quietly implements Phpfastcache in 
 * [Introducing to events](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV6%CB%96%5D-Introducing-to-events)
 * [Fetching all keys](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV5%CB%96%5D-Fetching-all-keys)
 * [The "Exception hierarchy" manual](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV5%CB%96%5D-PhpFastCache-Exceptions-manual)
+* [Make beautiful cache conditional callbacks](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV6%CB%96%5D-Cache-Conditional)
 * [Implement your own cache backends](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV7%CB%96%5D-Override-a-core-driver-%7C-Setup-a-custom-driver)
 * [Configuring a fallback cache backend](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV5%CB%96%5D-Configuring-a-fallback-driver)
 * [Try aggregated cache cluster](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV8%CB%96%5D-Aggregated-cache-cluster)
