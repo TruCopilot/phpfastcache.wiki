@@ -48,4 +48,17 @@ If the operation keeps failing on **SLAVE** backend, an exception will be thrown
 * Conflict on multiple reads: No, master is exclusive source except if it fails
 * Cluster size: 2 exactly: Master & Slave (Exception if more or less)
 
+### `STRATEGY_RANDOM_REPLICATION`
+Mostly used for development testing. Once built, the cluster will pickup a random cache backend (among the provided backends) for the rest of the cluster life. 
+Please note that the chosen backend wont change on every cluster operations.
+This means you have 1 chance out of (n count of pools) to find an existing cache item
+but also to write/delete an non-existing item.
+
+
+#### Specifications:
+* Read from chosen backend
+* Write on chosen backend
+* Delete on chosen backend
+* Conflict on multiple reads: No
+* Cluster size: 2 minimum, unlimited
 
