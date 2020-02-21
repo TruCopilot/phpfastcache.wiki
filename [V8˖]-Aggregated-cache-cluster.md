@@ -31,8 +31,8 @@ This is the mechanism you would use for a highly reliable & scalable cache mecha
 
 #### Specifications:
 * Read first working (but do not synchronize, with partial failure allowed),
-* Write on all (no partial allowed),
-* Delete on all (no partial allowed)
+* Write on all (with partial failure allowed)
+* Delete on all (with partial failure allowed)
 * Conflict on multiple reads: Keep first found item (without syncing the others)
 * Cluster size: 2 minimum, unlimited
 
@@ -46,7 +46,7 @@ If the operation keeps failing on **SLAVE** backend, an exception will be thrown
 * Write on all (with **MASTER** failure only allowed)
 * Delete on all (with **MASTER** failure only allowed)
 * Conflict on multiple reads: No, master is exclusive source except if it fails
-* Cluster size: 2 exactly: Master & Slave (Exception if more or less)
+* Cluster size: 2 exactly: Master & Slave (Exception thrown if more or less)
 
 ### `STRATEGY_RANDOM_REPLICATION`
 Mostly used for development testing. Once built, the cluster will pickup a random cache backend (among the provided backends) for the rest of the cluster life. 
