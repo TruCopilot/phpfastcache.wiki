@@ -3,7 +3,7 @@
 You will find here the resources you need to quietly implements Phpfastcache in your project.
 
 ### The good practices:
-* [Why calling getInstance() each time is a bad practice ?](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV5%5D-Why-calling-getInstance()-each-time-is-a-bad-practice-%3F)
+* [Why calling getInstance() each time is a bad practice ?](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV5%CB%96%5D-Why-calling-getInstance()-each-time-is-a-bad-practice-%3F)
 * [Unsupported characters in key identifiers](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV6%CB%96%5D-Unsupported-characters-in-key-identifiers)
 * [Check out the global support timeline ](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV4%CB%96%5D-Global-support-timeline)
 * [Dealing with cache slams](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV6%CB%96%5D-Dealing-with-cache-slams)
