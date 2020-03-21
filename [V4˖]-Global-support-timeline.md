@@ -47,4 +47,4 @@ Find below the release timelines:
 [![phpfastcache v6](https://user-images.githubusercontent.com/1332071/77234809-23a6cb00-6ba9-11ea-9f12-87307b8f57e3.png)](https://user-images.githubusercontent.com/1332071/77234809-23a6cb00-6ba9-11ea-9f12-87307b8f57e3.png)
 ***
 
-__Timeline gently provided by [Pincello](https://pincello.com)__
+_Timeline gently provided by [Pincello](https://pincello.com)_
