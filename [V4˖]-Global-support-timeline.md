@@ -44,7 +44,7 @@ Find below the release timelines:
 - January 2021: Stopping improvement and freezing the v6 functionalities
 - July 2023: End of support, stopping bugfix support except security issues
 - January 2024: End of life, stopping bugfix + security support
-[![phpfastcache v6](https://user-images.githubusercontent.com/1332071/77234809-23a6cb00-6ba9-11ea-9f12-87307b8f57e3.png)](https://user-images.githubusercontent.com/1332071/77234809-23a6cb00-6ba9-11ea-9f12-87307b8f57e3.png)
+[![phpfastcache v6](https://user-images.githubusercontent.com/1332071/77235040-89478700-6baa-11ea-8339-7650c7140561.png)](https://user-images.githubusercontent.com/1332071/77235040-89478700-6baa-11ea-8339-7650c7140561.png)
 ***
 
 _Timeline gently provided by [Pincello](https://pincello.com)_
