@@ -30,6 +30,15 @@ Find below the release timelines:
 - July 2020: End of life, stopping bugfix + security support
 ![phpfastcache v7](https://user-images.githubusercontent.com/1332071/40875013-43618fee-6678-11e8-931f-8d4d30e17595.png)
 
+***
+### V7.1 (September 2019)
+- July 2020: Stopping improvement and freezing the v7.1 functionalities
+- January 2020: End of support, stopping bugfix support except security issues
+- January 2021: End of life, stopping bugfix + security support
+![phpfastcache v7.1](https://user-images.githubusercontent.com/1332071/77234686-4dabbd80-6ba8-11ea-876d-66764f8bd2d5.png)
+
+
+
 
 
 
