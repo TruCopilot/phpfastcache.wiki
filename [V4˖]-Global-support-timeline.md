@@ -40,7 +40,7 @@ Find below the release timelines:
 
 
 ***
-### V8 LTS (June 2017)
+### V8 LTS (January 2020)
 - January 2021: Stopping improvement and freezing the v6 functionalities
 - July 2023: End of support, stopping bugfix support except security issues
 - January 2024: End of life, stopping bugfix + security support
