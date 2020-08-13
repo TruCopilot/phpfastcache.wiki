@@ -1,6 +1,6 @@
 As of the v5, a lot of changes has been introduced including psr6 implementation which will require that you update your code. However the V4 will be still updated and maintained until January 2018.
 
-Find below the release timelines:
+Find below the release timelines (LTS mentions means "_Long Term Support_"):
 
 ***
 ### V4 (February 2016)
