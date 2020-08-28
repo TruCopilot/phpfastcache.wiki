@@ -1,1 +1,1 @@
-Since the V7 is still actively supported, the changelog is [here](https://github.com/PHPSocialNetwork/phpfastcache/blob/master/CHANGELOG.md)
+Since the V7 is still actively supported, the changelog is [here](https://github.com/PHPSocialNetwork/phpfastcache/blob/v7/CHANGELOG.md)
