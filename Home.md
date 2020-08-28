@@ -18,7 +18,7 @@ You will find here the resources you need to quietly implements Phpfastcache in 
 * [V5 Changelog](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV5%5D-Changelog)
 * [V6 Changelog](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV6%5D-Changelog)
 * [V7 Changelog](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV7%5D-Changelog)
-* V8 Changelog (Soon)
+* [V8 Changelog](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV8%5D-Changelog)
 
 ### The basics
 * [Introduce yourself to cache tags](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV5%CB%96%5D-Introducing-cache-tags)
