@@ -1,7 +1,7 @@
 ### Important notice
 ---
 
-The cache contract is fondamentally the same exact concept and class than the former known [Cache Conditional (Wiki Doc)](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV6%CB%96%5D-Cache-Conditional)/
+The cache contract is fondamentally the same exact concept and class than the former known [Cache Conditional (Wiki Doc)](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV6%CB%96%5D-Cache-Conditional).
 
 However the class has changed its name:
 
