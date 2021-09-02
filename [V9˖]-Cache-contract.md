@@ -7,7 +7,7 @@ However the class has changed its name:
 
 The class `\Phpfastcache\Helper\CacheConditionalHelper` is now deprecated *, use `\Phpfastcache\CacheContract` instead.
 
-This new class `\Phpfastcache\CacheContract` works exactly the same as before and nothing changed except is name and namespace.
+This new class `\Phpfastcache\CacheContract` works exactly the same as before and nothing changed except its name and namespace.
 
 
 \* (but still usable with an `E_USER_DEPRECATED` notice)
