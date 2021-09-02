@@ -5,7 +5,7 @@ The cache contract is fondamentally the same exact concept and class than the fo
 
 However the class has changed its name:
 
-The class`\Phpfastcache\Helper\CacheConditionalHelper` is now deprecated *, use `\Phpfastcache\CacheContract` instead.
+The class `\Phpfastcache\Helper\CacheConditionalHelper` is now deprecated *, use `\Phpfastcache\CacheContract` instead.
 
 This new class `\Phpfastcache\CacheContract` works exactly the same as before and nothing changed except is name and namespace.
 
