@@ -3,6 +3,12 @@ Sometimes you may need to use a lot of conditional statement based on a cache en
 As of the V6 an helper is now available to make those operations easier:
 
 
+> :warning: V9 USERS, THIS DOCUMENTATION is outdated :warning:\
+> As of the `V9` the class has changed its name:\
+> The class`\Phpfastcache\Helper\CacheConditionalHelper` is now deprecated , use `\Phpfastcache\CacheContract` instead
+>
+> See the full documentation of Cache Contract [here](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV9%CB%96%5D-Cache-contract).
+
 ```php
 <?php
 
@@ -79,7 +85,15 @@ $cacheValue = (new CacheConditional($cacheInstance))->get($cacheKey, function ()
     return $RandomCacheValue . '-1337';
 }, $customTtl);
 ```
+:new: As of the `v8.0.6` the callback can receive the $cacheItem as a first parameter:
+```php
+$cacheValue = (new CacheConditional($cacheInstance))->get($cacheKey, function (CacheItemInterface $cacheItem) use ($RandomCacheValue) {
 
+    /**
+     * Here's your database/webservice/etc stuff
+     */
 
-
+    return $RandomCacheValue . '-1337';
+}, $customTtl);
+```
 
