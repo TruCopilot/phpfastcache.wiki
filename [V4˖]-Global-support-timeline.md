@@ -45,7 +45,7 @@ Find below the release timelines (LTS mentions means "_Long Term Support_"):
 - July 2023: End of support, stopping bugfix support except security issues
 - January 2024: End of life, stopping bugfix + security support
 [![phpfastcache v8](https://user-images.githubusercontent.com/1332071/77235040-89478700-6baa-11ea-8339-7650c7140561.png)](https://user-images.githubusercontent.com/1332071/77235040-89478700-6baa-11ea-8339-7650c7140561.png)
-***
+
 
 ***
 ### V9 (January 2022)
