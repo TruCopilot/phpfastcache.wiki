@@ -49,7 +49,7 @@ Find below the release timelines (LTS mentions means "_Long Term Support_"):
 
 ***
 ### V9 (January 2022)
-- July 2022: Stopping improvement and freezing the v8 functionalities
+- July 2022: Stopping improvement and freezing the v9 functionalities
 - December 2023: End of support, stopping bugfix support except security issues
 - December 2024: End of life, stopping bugfix + security support
 ![Phpfastcache v9(1)](https://user-images.githubusercontent.com/1332071/132058570-bca343ed-62be-4d54-8752-d6f06f77d8e8.png)
