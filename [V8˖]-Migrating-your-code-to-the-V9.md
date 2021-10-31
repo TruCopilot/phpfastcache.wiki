@@ -31,9 +31,9 @@ It is now replaced by `Couchbasev3` driver (SDK 3), the configuration options ar
 - Updated argument type #2 (`$items`) of `onCacheCommitItem()` event from `ExtendedCacheItemInterface[]` to `EventReferenceParameter($items)`
 - Updated argument type #2 (`$value`) of `onCacheItemSet()` event from `mixed` to `EventReferenceParameter(mixed $value)`
 
-See [EVENTS.md](./../EVENTS.md) file for more information
+See [EVENTS.md](https://github.com/PHPSocialNetwork/phpfastcache/blob/master/EVENTS.md) file for more information
 ### Upgraded Phpfastcache API
-- The Phpfastcache API has been upgraded to `4.0.0` with BC breaks. [See full changes](./../../CHANGELOG_API.md)
+- The Phpfastcache API has been upgraded to `4.0.0` with BC breaks. [See full changes](https://github.com/PHPSocialNetwork/phpfastcache/blob/master/CHANGELOG_API.md)
 - Renamed `Api::getPhpFastCacheVersion()` to `Api::getPhpfastcacheVersion()`
 - Renamed `Api::getPhpFastCacheChangelog()` to `Api::getPhpfastcacheChangelog()`
 - Renamed `Api::getPhpFastCacheGitHeadHash()` to `Api::getPhpfastcacheGitHeadHash()`
@@ -54,7 +54,7 @@ If you try to set a configuration value after the cache pool instance is being b
 However, you can always implement it by yourself if you want to by putting it back from previous versions using `\Phpfastcache\CacheManager::addCustomDriver()` method
 
 ------
-More information in our comprehensive [changelog](./../../CHANGELOG.md).
+More information in our comprehensive [changelog](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV9%5D-Changelog).
 
 
 
