@@ -31,7 +31,7 @@ It is now replaced by `Couchbasev3` driver (SDK 3), the configuration options ar
 - Updated argument type #2 (`$items`) of `onCacheCommitItem()` event from `ExtendedCacheItemInterface[]` to `EventReferenceParameter($items)`
 - Updated argument type #2 (`$value`) of `onCacheItemSet()` event from `mixed` to `EventReferenceParameter(mixed $value)`
 
-See [EVENTS.md](https://github.com/PHPSocialNetwork/phpfastcache/blob/master/EVENTS.md) file for more information
+See [EVENTS.md](https://github.com/PHPSocialNetwork/phpfastcache/blob/master/docs/EVENTS.md) file for more information
 ### Upgraded Phpfastcache API
 - The Phpfastcache API has been upgraded to `4.0.0` with BC breaks. [See full changes](https://github.com/PHPSocialNetwork/phpfastcache/blob/master/CHANGELOG_API.md)
 - Renamed `Api::getPhpFastCacheVersion()` to `Api::getPhpfastcacheVersion()`
