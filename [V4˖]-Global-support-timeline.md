@@ -1,7 +1,7 @@
 Find below the release timelines (LTS mentions means "_Long Term Support_"):
 
 ***
-### V9 (January 2022)
+### V9 (November 2021)
 - July 2022: Stopping improvement and freezing the v9 functionalities
 - December 2023: End of support, stopping bugfix support except security issues
 - December 2024: End of life, stopping bugfix + security support
