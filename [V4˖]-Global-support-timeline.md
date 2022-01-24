@@ -1,4 +1,4 @@
-Find below the release timelines (LTS mentions means "_Long Term Support_"):
+Find below the release timelines (LTS mention means "_Long Term Support_"):
 
 ***
 ### V9 (November 2021)
