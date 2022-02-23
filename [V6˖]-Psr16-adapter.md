@@ -1,13 +1,19 @@
 As of the V6 an helper is now available to allow you to make use of the [Psr16 adapter](http://www.php-fig.org/psr/psr-16/meta/).
 
 ```php
-
 /**
- * @author Khoa Bui (khoaofgod)  <khoaofgod@gmail.com> http://www.phpfastcache.com
+ *
+ * This file is part of Phpfastcache.
+ *
+ * @license MIT License (MIT)
+ *
+ * For full copyright and license information, please see the docs/CREDITS.txt and LICENCE files.
+ *
  * @author Georges.L (Geolim4)  <contact@geolim4.com>
+ * @author Contributors  https://github.com/PHPSocialNetwork/phpfastcache/graphs/contributors
  */
 
-use phpFastCache\Helper\Psr16Adapter;
+use Phpfastcache\Helper\Psr16Adapter;
 
 chdir(__DIR__);
 require_once __DIR__ . '/../vendor/autoload.php';
