@@ -23,4 +23,4 @@ if(!$Psr16Adapter->has('test-key')){
 
 ```
 
-:warning: The Psr16 adapter does not allow you to differentiate a null-stored value of a non-stored value value in contrast to a Psr6 architecture.
+:warning: The Psr16 adapter does not allow you to discriminate a null-stored value of a non-stored value value in contrast to a Psr6 architecture.
