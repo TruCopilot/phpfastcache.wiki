@@ -1,6 +1,6 @@
 Sometimes you may need to disable PhpFastCache for some reasons.
 
-As of the V5 there's not "on/off" setting anymore, you can use **Devnull** driver instead:
+As of the V5 there's no "on/off" setting anymore, but you can use **Devnull** driver instead:
 
 ```php
 use phpFastCache\CacheManager;
