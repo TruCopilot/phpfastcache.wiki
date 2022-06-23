@@ -1,3 +1,6 @@
+⚠️ This Wiki Page needs to be updated as it is currently outdated
+
+
 PhpFastCache offers you some custom Exception to help you to manage there error more easily.
 
 * _\phpFastCache\Exceptions\phpFastCacheCoreException_
