@@ -15,7 +15,6 @@ PhpFastCache has some options that you may want to know before using them, here'
 ### Global options
 * **fallback** _| string|bool_  (default: false)`[>=V4.2]` A driver name used in case the main driver stopped working. E.g. a missing php extension.
 * **fallbackConfig** _| ConfigurationOption|null_  (default: null)`[>=V7]` A dedicated `ConfigurationOption` object for the `fallback` driver, if needed.
-* **compress_data** _| bool (default: false)_ `[>=V4.3]` Compress stored data, if the backend supports it. Currently only supported by _Memcache(d)_ driver.
 * **limited_memory_each_object** _| int (default: 4096)_ `[>=V4.2]` Maximum size (bytes) of object stored in memory. Currently only supported by _Cookie_ driver.
 * **defaultTtl** _| int (default: 900)_ `[>=V5]` This option define a default ttl (time-to-live, in seconds) for item that has no specified expiration date/ttl.
 * **itemDetailedDate** _| bool (default: false)_ `[>=V6]` This option will define if the Items will make use of detailed dates such as Creation/modification date. Trying to access to these date without being explicitly enabled will throw a `LogicException`
@@ -42,3 +41,5 @@ These options differs depending the driver that you are using, see **/Examples**
 
 \* Drivers like _CouchBase_, _MongoDb_, _(P)redis_, _Ssdb_, etc.
 
+### Memcache(d) specific options
+* **compress_data** _| bool (default: false)_ `[>=V4.3 <V6.0]` Compress stored data, if the backend supports it. Currently only supported by _Memcache(d)_ driver.
