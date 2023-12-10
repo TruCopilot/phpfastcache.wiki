@@ -1,1 +1,1 @@
-The v7 changelog is [here](https://github.com/PHPSocialNetwork/phpfastcache/blob/v7/CHANGELOG.md)
+Since the V7 has its own branch, the changelog is located [here](https://github.com/PHPSocialNetwork/phpfastcache/blob/v7/CHANGELOG.md)
