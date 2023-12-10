@@ -1,1 +1,1 @@
-Since the V8 is still actively supported, the changelog is [here](https://github.com/PHPSocialNetwork/phpfastcache/blob/v8/CHANGELOG.md)
+Since the V8 has its own branch, the changelog is located [here](https://github.com/PHPSocialNetwork/phpfastcache/blob/v8/CHANGELOG.md)
