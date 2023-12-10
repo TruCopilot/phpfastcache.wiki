@@ -16,11 +16,11 @@ You will find here the resources you need to quietly implements Phpfastcache in 
 * [From V8 to V9](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV8%CB%96%5D-Migrating-your-code-to-the-V9)
 
 ### Review our "comprehensive changelog":
-* [V5 Changelog](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV5%5D-Changelog)
-* [V6 Changelog](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV6%5D-Changelog)
-* [V7 Changelog](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV7%5D-Changelog)
-* [V8 Changelog](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV8%5D-Changelog)
-* [V9 Changelog](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV9%5D-Changelog)
+* [V5 Changelog](https://github.com/PHPSocialNetwork/phpfastcache/blob/v5/CHANGELOG.md)
+* [V6 Changelog](https://github.com/PHPSocialNetwork/phpfastcache/blob/v6/CHANGELOG.md)
+* [V7 Changelog](https://github.com/PHPSocialNetwork/phpfastcache/blob/v7/CHANGELOG.md)
+* [V8 Changelog](https://github.com/PHPSocialNetwork/phpfastcache/blob/v8/CHANGELOG.md)
+* [V9 Changelog](https://github.com/PHPSocialNetwork/phpfastcache/blob/v9/CHANGELOG.md)
 
 ### The basics
 * [Introduce yourself to cache tags](https://github.com/PHPSocialNetwork/phpfastcache/wiki/%5BV5%CB%96%5D-Introducing-cache-tags)
