@@ -1,4 +1,12 @@
-Find below the release timelines (LTS mention means "_Long Term Support_"):
+### Find below the release timelines (LTS mention means "_Long Term Support_"):
+
+**EOD**: End of development (features, improvements).\
+**EOS**: End of support (EOD + bugfix except security fixes).\
+**EOL**: End of life (including security fixes).
+
+***
+### V10 (By the end of 2024)
+*Will be announced when beta stage will be reached*
 
 ***
 ### V9 (November 2021)
@@ -6,8 +14,20 @@ Find below the release timelines (LTS mention means "_Long Term Support_"):
 - December 2023: End of support, stopping bugfix support except security issues
 - December 2024: End of life, stopping bugfix + security support
 
-💡  **The V9.1 coming in april/may 2022 will extends the V9 timeline of one additional year.**
-![Phpfastcache v9(1)](https://user-images.githubusercontent.com/1332071/132058570-bca343ed-62be-4d54-8752-d6f06f77d8e8.png)
+### V9.1 (April 2022)
+💡  *The V9.1 released in April 2022 will extends the V9 timeline of one additional year based on 9.0.*
+
+### V9.2 (January 2024)
+💡  *The V9.2 coming in January 2024 will extends the V9 timeline of one additional year based on 9.1.*
+
+As of 1th January 2024 the V9 support is the following:
+* **EOD**: June 2024
+* **EOS**: December 2025
+* **EOL**: December 2026
+
+⚠️  **In any case you are mandatory to upgrade to the latest minor version of the V9 to gain support of it.**
+
+![Phpfastcache v9](https://github.com/PHPSocialNetwork/phpfastcache/assets/1332071/11246302-a3ba-4ede-8e32-252b962edf48)
 
 
 ***
