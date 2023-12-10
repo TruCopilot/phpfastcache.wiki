@@ -1,1 +1,1 @@
-Since the V9 is still actively supported, the changelog is [here](https://github.com/PHPSocialNetwork/phpfastcache/blob/master/CHANGELOG.md)
+Since the V9 is still actively supported, the changelog is located [here](https://github.com/PHPSocialNetwork/phpfastcache/blob/master/CHANGELOG.md)
