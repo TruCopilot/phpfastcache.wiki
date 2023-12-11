@@ -1,3 +1,9 @@
+> ⚠️  As of the V9.2 the **preventCacheSlams** and **cacheSlamsTimeout** options is deprecated.\
+Then it will be removed from non files-based drivers as of v10.\
+The reason is that moderns drivers likes Redis, Memcached, Couchbase do well handle concurrency.\
+This option has been made only for files-based drivers that have low performances and will be now limited to those drivers: `Files`, `Sqlite`, and `Leveldb`.
+
+
 Sometimes you are facing with a known issue: The cache slams.
 
 Basically the cache slams occurs when you have multiple concurrent requests that attempt to write the same big set of data into the cache.
