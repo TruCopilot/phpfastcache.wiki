@@ -21,8 +21,8 @@ The following table will let you see the support of this feature as of v9.2:
 | Leveldb     | 🔴                      | 🔴                           |                                                                                                                                   |
 | Memcache    | 🔴                      | 🔴                           |                                                                                                                                   |
 | Memcached   | 🟧                       | 🔴                           | No native pattern support. The internal `getAllKeys()` method of Memcached is broken on some versions.                            |
-| Memstatic   | ✅                       | 🚧                           | Pattern support in development.                                                                                                   |
-| Mongodb     | 🔴                      | 🔴                           |                                                                                                                                   |
+| Memstatic   | ✅                       | ✅                           | Pattern support in development.                                                                                                   |
+| Mongodb     | ✅                      | ✅                           |                                                                                                                                   |
 | Predis      | 🚧                      | 🔴                           | Planned                                                                                                                           |
 | Redis       | ✅                       | ✅                            | [Pattern documentation](https://redis.io/commands/keys/)                                                                          |
 | Solr        | ✅                       | ✅                            | [Pattern documentation](https://solr.apache.org/guide/6_6/the-standard-query-parser.html#TheStandardQueryParser-WildcardSearches) |
