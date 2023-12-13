@@ -20,7 +20,7 @@ The following table will let you see the support of this feature as of v9.2:
 | Firestore   | 🔴                      | 🔴                           |                                                                                                                                   |
 | Leveldb     | 🔴                      | 🔴                           |                                                                                                                                   |
 | Memcache    | 🔴                      | 🔴                           |                                                                                                                                   |
-| Memcached   | ✅                       | 🔴                           | No native pattern support. The internal `getAllKeys()` method of Memcached is broken on some versions.                            |
+| Memcached   | 🟧                       | 🔴                           | No native pattern support. The internal `getAllKeys()` method of Memcached is broken on some versions.                            |
 | Memstatic   | ✅                       | 🚧                           | Pattern support in development.                                                                                                   |
 | Mongodb     | 🔴                      | 🔴                           |                                                                                                                                   |
 | Predis      | 🚧                      | 🔴                           | Planned                                                                                                                           |
