@@ -12,12 +12,12 @@ The following table will let you see the support of this feature as of v9.2:
 | Arangodb    | 🔴                      | 🔴                           |                                                                                                                                   |
 | Cassandra   | 🔴                      | 🔴                           |                                                                                                                                   |
 | Couchbasev3 | 🔴                      | 🔴                           |                                                                                                                                   |
-| Couchdb     | 🔴                      | 🔴                           |                                                                                                                                   |
+| Couchdb     | ✅                      | 🔴                           | No native pattern support.                                                                                                       |
 | Devnull     | 🔴                      | 🔴                           |                                                                                                                                   |
 | Devrandom   | 🔴                      | 🔴                           |                                                                                                                                   |
 | Dynamodb    | 🔴                      | 🔴                           |                                                                                                                                   |
 | Files       | 🔴                      | 🔴                           |                                                                                                                                   |
-| Firestore   | ✅                      | 🔴                           |No native pattern support.                                                                                                    |
+| Firestore   | ✅                      | 🔴                           | No native pattern support.                                                                                                    |
 | Leveldb     | 🔴                      | 🔴                           |                                                                                                                                   |
 | Memcache    | 🔴                      | 🔴                           |                                                                                                                                   |
 | Memcached   | 🟧                       | 🔴                           | No native pattern support. The internal `getAllKeys()` method of Memcached is broken on some versions.                            |
